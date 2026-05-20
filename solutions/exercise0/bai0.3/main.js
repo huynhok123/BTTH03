@@ -38,11 +38,11 @@ console.log("true là:", typeof true); // boolean
 // 3. Có phải bắt buộc không? (boolean)
 // 4. Điểm số (number, chưa có → undefined)
 
-let tenMonHoc = "";
-console.log(typeof tenMonHoc);
-let soTinChi = 8;
-console.log(typeof soTinChi);
+let tenMonHoc = "nen tang web";
+console.log(tenMonHoc);
+let soTinChi = 3;
+console.log(soTinChi);
 let coBatBuocKhong = false;
-console.log(typeof coBatBuocKhong);
+console.log(coBatBuocKhong);
 let diemSo;
-console.log(typeof diemSo);
+console.log(diemSo);
